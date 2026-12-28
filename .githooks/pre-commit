@@ -1,0 +1,4 @@
+#!/bin/sh
+# Fail the commit if the dependency tree has known vulnerabilities.
+# Emergency bypass: git commit --no-verify
+bun audit
